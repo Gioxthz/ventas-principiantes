@@ -1,0 +1,5 @@
+﻿schema_version: "1.1"
+name: dia-3-que-me-toca
+expected_outcome: |
+  Identifica que hoy es el día 3 (fase 2, prueba orgánica) y da una lista corta de acciones del día con metas en números, siguiendo la rutina diaria y sin anuncios pagados.
+
