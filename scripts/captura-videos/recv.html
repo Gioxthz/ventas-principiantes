@@ -1,0 +1,3 @@
+<html><body>recv<script>
+window.addEventListener('message',async e=>{const {n,data}=e.data; const r=await fetch('/save?n='+n,{method:'POST',body:data}); e.source.postMessage({ok:n,status:r.status},'*');});
+</script></body></html>
