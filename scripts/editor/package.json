@@ -1,0 +1,11 @@
+{
+    "name":  "editor-tools",
+    "version":  "1.0.0",
+    "private":  true,
+    "type":  "commonjs",
+    "dependencies":  {
+                         "@ffmpeg.wasm/core-st":  "^0.13.2",
+                         "@ffmpeg.wasm/main":  "^0.13.1",
+                         "@huggingface/transformers":  "^4.3.2"
+                     }
+}
