@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: messenger-clienta-la-raza
+expected_outcome: |
+  Respuesta corta lista para pegar: confirma disponibilidad, precio con entrega personal, propone La Raza en un día fijo y pide el apartado vigente sin inventar datos de pago.
+
